@@ -1,0 +1,86 @@
+[
+    {
+        "name": "-50 mV",
+        "hex": "CEFFFFFF"
+    },
+    {
+        "name": "-45 mV",
+        "hex": "D3FFFFFF"
+    },
+    {
+        "name": "-40 mV",
+        "hex": "D8FFFFFF"
+    },
+    {
+        "name": "-35 mV",
+        "hex": "DDFFFFFF"
+    },
+    {
+        "name": "-30 mV",
+        "hex": "E2FFFFFF"
+    },
+    {
+        "name": "-25 mV",
+        "hex": "E7FFFFFF"
+    },
+    {
+        "name": "-20 mV",
+        "hex": "ECFFFFFF"
+    },
+    {
+        "name": "-15 mV",
+        "hex": "F1FFFFFF"
+    },
+    {
+        "name": "-10 mV",
+        "hex": "F6FFFFFF"
+    },
+    {
+        "name": "-5 mV",
+        "hex": "FBFFFFFF"
+    },
+    {
+        "name": "Unset",
+        "hex": "00000000"
+    },
+    {
+        "name": "+5 mV",
+        "hex": "05000000"
+    },
+    {
+        "name": "+10 mV",
+        "hex": "0A000000"
+    },
+    {
+        "name": "+15 mV",
+        "hex": "0F000000"
+    },
+    {
+        "name": "+20 mV",
+        "hex": "14000000"
+    },
+    {
+        "name": "+25 mV",
+        "hex": "19000000"
+    },
+    {
+        "name": "+30 mV",
+        "hex": "1E000000"
+    },
+    {
+        "name": "+35 mV",
+        "hex": "23000000"
+    },
+    {
+        "name": "+40 mV",
+        "hex": "28000000"
+    },
+    {
+        "name": "+45 mV",
+        "hex": "2D000000"
+    },
+    {
+        "name": "+50 mV",
+        "hex": "32000000"
+    }
+]

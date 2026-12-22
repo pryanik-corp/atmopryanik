@@ -1,0 +1,33 @@
+# atmopryanik
+
+Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Ultrahand Reload + atmopryanik Tuner), переименованная из UltraNX.
+
+- Автор сборки/обновлений: [pryanik-dev](https://github.com/pryanik-dev)
+- Обновления: [github.com/pryanik-dev/atmopryanik/releases](https://github.com/pryanik-dev/atmopryanik/releases/latest)
+
+## Установка
+
+Скопируйте содержимое репозитория (папки `atmosphere`, `bootloader`, `config`, `switch`, `SaltySD`, `warmboot_mariko`, файлы `exosphere.ini`, `hbmenu.nro`, `payload.bin`) в корень SD-карты.
+
+## Обновление
+
+### AIO-Switch-Updater (всё в одном)
+
+В `config/aio-switch-updater/custom_packs.json` уже прописаны пользовательские пакеты:
+
+- `[PACK] atmopryanik` — полная сборка: `https://github.com/pryanik-dev/atmopryanik/releases/latest/download/atmopryanik.zip`
+- `[PACK] atmopryanik Tuner` — только пакет тюнера: `https://github.com/pryanik-dev/atmopryanik/releases/latest/download/atmopryanik-tuner.zip`
+
+Откройте `aio-switch-updater` на консоли → вкладка Custom Downloads → выберите пакет. Скрипт скачает последний релиз с GitHub и распакует его в корень SD.
+
+### atmopryanik Tuner
+
+В пакете `switch/.packages/atmopryanik Tuner` раздел Updater — `Update All` скачивает обновления с релизов `pryanik-dev/atmopryanik` (`atmopryanik-tuner.zip`, `HOC.zip`, `atmocam-*.zip`).
+
+## Заставка
+
+`bootloader/res/bootscreen.bmp` и иконки `atmo_cfw.bmp`, `atmo_sm.bmp`, `atmo_fusee_nobox.bmp` заменены на заставку Atmosphère с надписью `atmopryanik`, значком GitHub и ником `pryanik-dev` в правом нижнем углу.
+
+## Благодарности
+
+Сборка основана на UltraNX (redraz), Atmosphère-NX, Hekate (CTCaer), Ultrahand Overlay (ppkantorski), AIO-Switch-Updater (HamletDuFromage) и других открытых проектов. Внешние ссылки на загрузку сторонних хомбрю в `Data/Updater/Software.ini` ведут на их оригинальные источники.

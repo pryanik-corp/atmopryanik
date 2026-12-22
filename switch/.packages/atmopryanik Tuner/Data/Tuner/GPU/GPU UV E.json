@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Disable                [0]",
+        "dec": "0"
+    },
+    {
+        "name": "SLT Table             [1]",
+        "dec": "1"
+    },
+    {
+        "name": "HiOPT                  [2]",
+        "dec": "2"
+    }
+]

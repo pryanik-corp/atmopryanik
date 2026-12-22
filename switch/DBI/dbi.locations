@@ -1,0 +1,14 @@
+[Location_0]
+Name=notUltraNX RU
+Type=ApacheHTTP
+URL=https://dbi.ultranx.ru/
+
+[Location_1]
+Name=notUltraNX EN
+Type=ApacheHTTP
+URL=https://dbi.ultranx.ru/en/
+
+[Location_2]
+Name=Horizon OS
+Type=GitHub
+URL=github:THZoria/NX_Firmware
