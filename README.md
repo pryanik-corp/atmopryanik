@@ -5,7 +5,7 @@
 Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Ultrahand Reload + atmopryanik Tuner).
 
 - Автор форка и обновлений: [pryanik-dev](https://github.com/pryanik-dev)
-- Обновления: [github.com/pryanik-dev/atmopryanik/releases](https://github.com/pryanik-dev/atmopryanik/releases/latest)
+- Обновления: [github.com/pryanik-corp/atmopryanik/releases](https://github.com/pryanik-corp/atmopryanik/releases/latest)
 
 ## Установка
 
@@ -17,14 +17,14 @@
 
 В `config/aio-switch-updater/custom_packs.json` уже прописаны пользовательские пакеты:
 
-- `[PACK] atmopryanik` — полная сборка: `https://github.com/pryanik-dev/atmopryanik/releases/latest/download/atmopryanik.zip`
-- `[PACK] atmopryanik Tuner` — только пакет тюнера: `https://github.com/pryanik-dev/atmopryanik/releases/latest/download/atmopryanik-tuner.zip`
+- `[PACK] atmopryanik` — полная сборка: `https://github.com/pryanik-corp/atmopryanik/releases/latest/download/atmopryanik.zip`
+- `[PACK] atmopryanik Tuner` — только пакет тюнера: `https://github.com/pryanik-corp/atmopryanik/releases/latest/download/atmopryanik-tuner.zip`
 
 Откройте `aio-switch-updater` на консоли → вкладка Custom Downloads → выберите пакет. Скрипт скачает последний релиз с GitHub и распакует его в корень SD.
 
 ### atmopryanik Tuner
 
-В пакете `switch/.packages/atmopryanik Tuner` раздел Updater — `Update All` скачивает обновления с релизов `pryanik-dev/atmopryanik` (`atmopryanik-tuner.zip`, `HOC.zip`, `atmocam-*.zip`).
+В пакете `switch/.packages/atmopryanik Tuner` раздел Updater — `Update All` скачивает обновления с релизов `pryanik-corp/atmopryanik` (`atmopryanik-tuner.zip`, `HOC.zip`, `atmocam-*.zip`).
 
 ## Заставка
 
