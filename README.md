@@ -4,6 +4,10 @@
 
 Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Ultrahand Reload + atmopryanik Tuner).
 
+## Загрузчик Hekate
+
+Загрузчик Hekate в этой сборке настроен на русском языке. При запуске Hekate показывает меню с профилями `Атмосфера (Atmosphere)`, `Безопасный режим (Safe Mode)` и `Режим Fusée (Fusee Mode)` — см. `bootloader/hekate_ipl.ini`.
+
 - Автор форка и обновлений: [pryanik-corp/atmopryanik](https://github.com/pryanik-corp/atmopryanik)
 - Обновления: [github.com/pryanik-corp/atmopryanik/releases](https://github.com/pryanik-corp/atmopryanik/releases/latest)
 
