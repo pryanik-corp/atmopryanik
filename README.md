@@ -4,7 +4,7 @@
 
 Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Ultrahand Reload + atmopryanik Tuner).
 
-- Автор форка и обновлений: [pryanik-dev](https://github.com/pryanik-dev)
+- Автор форка и обновлений: [pryanik-corp/atmopryanik](https://github.com/pryanik-corp/atmopryanik)
 - Обновления: [github.com/pryanik-corp/atmopryanik/releases](https://github.com/pryanik-corp/atmopryanik/releases/latest)
 
 ## Установка
@@ -28,7 +28,8 @@
 
 ## Заставка
 
-`bootloader/res/bootscreen.bmp` и иконки `atmo_cfw.bmp`, `atmo_sm.bmp`, `atmo_fusee_nobox.bmp` заменены на заставку Atmosphère с надписью `atmopryanik`, значком GitHub и ником `pryanik-dev` в правом нижнем углу.
+- `bootloader/res/bootscreen.bmp` (и иконки `atmo_cfw.bmp`, `atmo_sm.bmp`, `atmo_fusee_nobox.bmp`) — заставка Hekate: логотип Atmosphère, крупная надпись `atmopryanik`, в правом нижнем углу значок GitHub и ник `pryanik-corp/atmopryanik`.
+- `atmosphere/package3` — встроенный splash-экран Atmosphère (показывается при запуске вместо логотипа Nintendo): логотип Atmosphère, надпись `atmopryanik` и бейдж GitHub `pryanik-corp/atmopryanik` в правом нижнем углу. Вшит официальным скриптом Atmosphère `utilities/insert_splash_screen.py` (изображение 1280×720).
 
 ## Благодарности
 
