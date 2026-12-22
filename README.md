@@ -1,8 +1,10 @@
 # atmopryanik
 
-Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Ultrahand Reload + atmopryanik Tuner), переименованная из UltraNX.
+**atmopryanik — это форк сборки UltraNX (Ultra).** Проект взят за основу у UltraNX (redraz) и переименован: все упоминания Ultra заменены на atmopryanik, добавлена своя заставка и обновление с GitHub. Это не оригинальная разработка с нуля, а переработанный форк.
 
-- Автор сборки/обновлений: [pryanik-dev](https://github.com/pryanik-dev)
+Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Ultrahand Reload + atmopryanik Tuner).
+
+- Автор форка и обновлений: [pryanik-dev](https://github.com/pryanik-dev)
 - Обновления: [github.com/pryanik-dev/atmopryanik/releases](https://github.com/pryanik-dev/atmopryanik/releases/latest)
 
 ## Установка
