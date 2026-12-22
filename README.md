@@ -29,7 +29,7 @@
 ## Заставка
 
 - `bootloader/res/bootscreen.bmp` (и иконки `atmo_cfw.bmp`, `atmo_sm.bmp`, `atmo_fusee_nobox.bmp`) — заставка Hekate: логотип Atmosphère, крупная надпись `atmopryanik`, в правом нижнем углу значок GitHub и ник `pryanik-corp/atmopryanik`.
-- `atmosphere/package3` — встроенный splash-экран Atmosphère (показывается при запуске вместо логотипа Nintendo): логотип Atmosphère, надпись `atmopryanik` и бейдж GitHub `pryanik-corp/atmopryanik` в правом нижнем углу. Вшит официальным скриптом Atmosphère `utilities/insert_splash_screen.py` (изображение 1280×720).
+- `atmosphere/package3` — встроенный splash-экран при запуске Atmosphère (вместо логотипа Nintendo): собственный экран с крупным знаком GitHub и надписью `pryanik-corp/atmopryanik` слева. Вшит официальным скриптом Atmosphère `utilities/insert_splash_screen.py` (изображение 1280×720).
 
 ## Благодарности
 
