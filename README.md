@@ -1,15 +1,17 @@
-# atmopryanik
+# atmopryanik beta 0.0.1
 
 **atmopryanik — это форк сборки UltraNX (Ultra).** Проект взят за основу у UltraNX (redraz) и переименован: все упоминания Ultra заменены на atmopryanik, добавлена своя заставка и обновление с GitHub. Это не оригинальная разработка с нуля, а переработанный форк.
 
-Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Ultrahand Reload + atmopryanik Tuner).
+Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Sphaira + Ultrahand Reload + atmopryanik Tuner).
+
+Текущая версия: **beta 0.0.1**. Версии готовой стабильной ветки начнутся с **1.0.0**.
 
 - Автор форка и обновлений: [pryanik-corp/atmopryanik](https://github.com/pryanik-corp/atmopryanik)
 - Обновления: [github.com/pryanik-corp/atmopryanik/releases](https://github.com/pryanik-corp/atmopryanik/releases/latest)
 
 ## Установка
 
-Скопируйте содержимое репозитория (папки `atmosphere`, `bootloader`, `config`, `switch`, `SaltySD`, `warmboot_mariko`, файлы `exosphere.ini`, `hbmenu.nro`, `payload.bin`) в корень SD-карты.
+Скопируйте содержимое репозитория (папки `atmosphere`, `bootloader`, `config`, `switch`, `SaltySD`, `warmboot_mariko`, файлы `exosphere.ini`, `hbmenu.nro`, `payload.bin`) в корень SD-карты. Файл `hbmenu.nro` в beta 0.0.1 содержит Sphaira 1.1.6.
 
 ## Обновление
 
