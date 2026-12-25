@@ -1,10 +1,11 @@
 {
     "about": false,
+    "atmop": false,
     "atmosphere": true,
     "cfw": true,
-    "firmwares": true,
+    "firmwares": false,
     "cheats": false,
-    "custom": false,
+    "custom": true,
     "outdatedtitles": false,
     "jccolor": false,
     "pccolor": false,

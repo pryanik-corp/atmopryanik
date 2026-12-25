@@ -1,8 +1,4 @@
 {
-  "ams": {
-    "[PACK] atmopryanik": "https://github.com/pryanik-corp/atmopryanik/releases/latest/download/atmopryanik.zip"
-  },
-  "misc": {
-    "[PACK] atmopryanik Tuner": "https://github.com/pryanik-corp/atmopryanik/releases/latest/download/atmopryanik-tuner.zip"
-  }
+  "ams": {},
+  "misc": {}
 }

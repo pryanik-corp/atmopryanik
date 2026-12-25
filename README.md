@@ -1,28 +1,23 @@
-# atmopryanik beta 0.0.1
+# atmopryanik 1.0.0
 
 **atmopryanik — это форк сборки UltraNX (Ultra).** Проект взят за основу у UltraNX (redraz) и переименован: все упоминания Ultra заменены на atmopryanik, добавлена своя заставка и обновление с GitHub. Это не оригинальная разработка с нуля, а переработанный форк.
 
 Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Sphaira + Ultrahand Reload + atmopryanik Tuner).
 
-Текущая версия: **beta 0.0.1**. Версии готовой стабильной ветки начнутся с **1.0.0**.
+Текущая версия: **1.0.0**.
 
 - Автор форка и обновлений: [pryanik-corp/atmopryanik](https://github.com/pryanik-corp/atmopryanik)
 - Обновления: [github.com/pryanik-corp/atmopryanik/releases](https://github.com/pryanik-corp/atmopryanik/releases/latest)
 
 ## Установка
 
-Скопируйте содержимое репозитория (папки `atmosphere`, `bootloader`, `config`, `switch`, `SaltySD`, `warmboot_mariko`, файлы `exosphere.ini`, `hbmenu.nro`, `payload.bin`) в корень SD-карты. Файл `hbmenu.nro` в beta 0.0.1 содержит Sphaira 1.1.6.
+Скопируйте содержимое репозитория (папки `atmosphere`, `bootloader`, `config`, `switch`, `SaltySD`, `warmboot_mariko`, файлы `exosphere.ini`, `hbmenu.nro`, `payload.bin`) в корень SD-карты. Файл `hbmenu.nro` содержит Sphaira 1.1.6.
 
 ## Обновление
 
-### AIO-Switch-Updater (всё в одном)
+### AIO-Switch-Updater
 
-В `config/aio-switch-updater/custom_packs.json` уже прописаны пользовательские пакеты:
-
-- `[PACK] atmopryanik` — полная сборка: `https://github.com/pryanik-corp/atmopryanik/releases/latest/download/atmopryanik.zip`
-- `[PACK] atmopryanik Tuner` — только пакет тюнера: `https://github.com/pryanik-corp/atmopryanik/releases/latest/download/atmopryanik-tuner.zip`
-
-Откройте `aio-switch-updater` на консоли → вкладка Custom Downloads → выберите пакет. Скрипт скачает последний релиз с GitHub и распакует его в корень SD.
+В AIO добавлена верхняя вкладка `Скачать AtmoP`: она показывает текущую версию atmopryanik, версию Atmosphère, предупреждение, если установлена не atmopryanik, и кнопку `Скачать Atmopryanik 1.0.0` — скачивание и распаковка `atmopryanik.zip` из последнего релиза GitHub в корень SD. Вкладка `Загрузить прошивку` берёт списки из локального `nx-links.json` (THZoria/NX_Firmware), старая вкладка `Сторонние загрузки` отключена.
 
 ### atmopryanik Tuner
 
