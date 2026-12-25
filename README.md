@@ -1,10 +1,10 @@
-# atmopryanik 1.0.0
+# atmopryanik 1.0.1
 
 **atmopryanik — это форк сборки UltraNX (Ultra).** Проект взят за основу у UltraNX (redraz) и переименован: все упоминания Ultra заменены на atmopryanik, добавлена своя заставка и обновление с GitHub. Это не оригинальная разработка с нуля, а переработанный форк.
 
 Сборка Atmosphere CFW для Nintendo Switch (Hekate + Atmosphère + Sphaira + Ultrahand Reload + atmopryanik Tuner).
 
-Текущая версия: **1.0.0**.
+Текущая версия: **1.0.1**.
 
 - Автор форка и обновлений: [pryanik-corp/atmopryanik](https://github.com/pryanik-corp/atmopryanik)
 - Обновления: [github.com/pryanik-corp/atmopryanik/releases](https://github.com/pryanik-corp/atmopryanik/releases/latest)
@@ -15,9 +15,9 @@
 
 ## Обновление
 
-### AIO-Switch-Updater
+### Atmopryanik Updater
 
-В AIO добавлена верхняя вкладка `Скачать AtmoP`: она показывает текущую версию atmopryanik, версию Atmosphère, предупреждение, если установлена не atmopryanik, и кнопку `Скачать Atmopryanik 1.0.0` — скачивание и распаковка `atmopryanik.zip` из последнего релиза GitHub в корень SD. Вкладка `Загрузить прошивку` берёт списки из локального `nx-links.json` (THZoria/NX_Firmware), старая вкладка `Сторонние загрузки` отключена.
+В приложении `Atmopryanik Updater` (AIO-Switch-Updater) верхняя вкладка `Обновить Atmopryanik` показывает текущую версию Atmopryanik, версию Atmosphere, тип консоли (Erista/Mariko) и кнопку `Atmopryanik 1.0.1` — она скачивает и распаковывает `atmopryanik.zip` из последнего релиза GitHub в корень SD. Если установлена не Atmopryanik, приложение сообщает об этом. Вкладка `Скачать прошивку` берёт списки из локального `nx-links.json` (THZoria/NX_Firmware), старая вкладка `Сторонние загрузки` отключена.
 
 ### atmopryanik Tuner
 
